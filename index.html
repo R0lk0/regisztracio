@@ -48,7 +48,13 @@
         const output = document.getElementById("output");
 
         btn.addEventListener(("click"), ()=>{
-            if(!email.value.includes("@") || email.value.length - email.value.lastIndexOf(".") > 3 || email.value.length - email.value.lastIndexOf(".") < 2){
+            if (email.value == ""){
+                output.innerHTML = `Írja be az email címet!`;
+            }
+            else if (jelszo.value == "" || jelszoujra.value == ""){
+                output.innerHTML = `Írja be a jelszót!`;
+            }
+            else if(!email.value.includes("@") || email.value.length - email.value.lastIndexOf(".") > 4 || email.value.length - email.value.lastIndexOf(".") < 3){
                 output.innerHTML = `Hibás email cím!`;
             }
             else if (jelszo.value != jelszoujra.value){
