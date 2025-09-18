@@ -1,18 +1,43 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="hu">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        body{
+            width: 100%;
+            height: 920px;
+            background-image: url(top\ image\ 800.jpg);
+            background-repeat: no-repeat;
+            background-size: 100% 100%;
+        }
+        #container{
+            background-color: rgba(224, 224, 224, 0.8);
+            display: flex;
+            flex-direction: column;
+            width: 400px;
+            margin: auto;
+            margin-top: 100px;
+        }
+        input, button{
+            margin: 5px;
+        }
+    </style>
 </head>
 <body>
-    <h1>Regisztráció</h1>
+    
     <div id="container">
+        <h1 style="text-align: center; color: white;">Regisztráció</h1>
         <input type="text" id="email" placeholder="email cím">
         <input type="password" id="jelszo" placeholder="jelszó">
         <input type="password" id="jelszoujra" placeholder="jelszó újra">
         <button id="btn">bejelentkezés</button>
-        <div id="output"></div>
+        <div id="output" style="text-align: center; color: white; font-size: 20px; padding-bottom: 5px;"></div>
     </div>
 
     <script>
