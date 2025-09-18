@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Regisztráció</h1>
+    <div id="container">
+        <input type="text" id="email" placeholder="email cím">
+        <input type="password" id="jelszo" placeholder="jelszó">
+        <input type="password" id="jelszoujra" placeholder="jelszó újra">
+        <button id="btn">bejelentkezés</button>
+        <div id="output"></div>
+    </div>
+
+    <script>
+        const email = document.getElementById("email");
+        const jelszo = document.getElementById("jelszo");
+        const jelszoujra = document.getElementById("jelszoujra");
+        const btn = document.getElementById("btn");
+        const output = document.getElementById("output");
+
+        btn.addEventListener(("click"), ()=>{
+            if(!email.value.includes("@") || email.value.length - email.value.lastIndexOf(".") > 3 || email.value.length - email.value.lastIndexOf(".") < 2){
+                output.innerHTML = `Hibás email cím!`;
+            }
+            else if (jelszo.value != jelszoujra.value){
+                output.innerHTML = `Nem egyezik a két jelszó!`;
+            }
+            else{
+                output.innerHTML = `Sikeres regisztráció`;
+            }
+        })
+
+    </script>
+</body>
+</html>
